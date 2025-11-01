@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Master: The LLM Skills Game",
+  "description": "A game which helps improve a novice's prompt writing skills. It includes a structured, step-by-step, points-based system covering best practices for modern LLMs, including data analysis and coding.",
+  "requestFramePermissions": []
+}
